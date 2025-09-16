@@ -1,0 +1,44 @@
+<div class="p-4">
+    <h2>Popis zaposlenika</h2>
+
+<button (click)="addEmployee()">Dodaj zaposlenika</button> <br><br>
+<button  (click)="exportToExcel()">Export u Excel</button><br><br>
+    <input type="text"
+    [(ngModel)]="searchTerm"
+    (input)="onSearch()"
+    placeholder="Pretraži po imenu..."
+    class="form-control mb-3"/>
+<br><br>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th (click)="changeSort('name')">Ime</th>
+                <th (click)="changeSort('surname')">Prezime</th>
+                <th (click)="changeSort('department')">Odjel</th>
+                <th (click)="changeSort('position')">Radno mjesto</th>
+                <th (click)="changeSort('hireTime')">Datum zapošljavanja</th>
+                <th (click)="changeSort('workYears')">Staž</th>
+                <th (click)="changeSort('annualLeaveDays')">Godišnji odmor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let emp of employees">
+                <td>{{emp.name}}</td>
+                <td>{{emp.surname}}</td>
+                 <td>{{emp.department}}</td>
+                <td>{{emp.position}}</td>
+                <td>{{emp.hireTime | date:'short'}}</td>
+                <td>{{emp.workYears }}</td>
+                <td>{{emp.annualLeaveDays }}
+                <td><button (click)="editEmployee(emp.id)">Uredi</button></td>
+                <td><button (click)="onDelete(emp.id)" [disabled]="!isAdmin">Ukloni</button></td>
+            </tr>
+        </tbody>
+    </table>
+<br><br>
+    <div class="d-flex justify-content-between">
+        <button (click)="prevPage()" [disabled]="page===1">Prethodna</button>
+        <span>Stranica {{page}}</span>
+        <button (click)="nextPage()" [disabled]="page*pageSize >= totalCount">Sljedeća</button>
+    </div>
+</div>

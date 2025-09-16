@@ -1,0 +1,529 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81D70F06-7749-41CA-92FD-DCC70BC75891}|..\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleave.dataaccess\\personalleavedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81D70F06-7749-41CA-92FD-DCC70BC75891}|..\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleave.dataaccess\\ipersonalleavedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD665C0-400A-4FFC-8939-DBAC07AF4F5D}|..\\AuthService\\AuthService.csproj|c:\\users\\ema19\\source\\repos\\aestus\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\controllers\\versioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:controllers\\versioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D18D07-62FA-485B-A535-EC0C662E44DE}|..\\EmployeeService\\EmployeeService.csproj|c:\\users\\ema19\\source\\repos\\aestus\\employeeservice\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D18D07-62FA-485B-A535-EC0C662E44DE}|..\\EmployeeService\\EmployeeService.csproj|c:\\users\\ema19\\source\\repos\\aestus\\employeeservice\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\configureswaggeroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:configureswaggeroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD665C0-400A-4FFC-8939-DBAC07AF4F5D}|..\\AuthService\\AuthService.csproj|c:\\users\\ema19\\source\\repos\\aestus\\authservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679B28EF-F06D-4EE3-94BE-15678E10E3AF}|..\\PersonalLeave.Models\\PersonalLeave.Models.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleave.models\\map\\mapprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679B28EF-F06D-4EE3-94BE-15678E10E3AF}|..\\PersonalLeave.Models\\PersonalLeave.Models.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleave.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|c:\\users\\ema19\\source\\repos\\aestus\\personalleaveapp\\personalleaveapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EBA7EC8B-B94A-4010-BB6A-D8F2F27B1140}|PersonalLeaveApp.csproj|solutionrelative:personalleaveapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\EmployeeRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\EmployeeService\\IEmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\EmployeeService\\EmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\AuthService\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\AuthService\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\AuthService\\AuthService.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Map\\MapProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\Models\\PersonalLeaveContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\LoginResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ErrorController.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "Controllers\\ErrorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T06:05:34.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPersonalLeaveDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "RelativeToolTip": "..\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:26:00.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonalLeaveDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "RelativeToolTip": "..\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIAwwCsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:24:04.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\EmployeeService\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeService\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\EmployeeService\\IEmployeeService.cs",
+              "RelativeToolTip": "..\\EmployeeService\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:23:52.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\EmployeeService\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeService\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\EmployeeService\\EmployeeService.cs",
+              "RelativeToolTip": "..\\EmployeeService\\EmployeeService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:22:32.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VersionController.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\VersionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VersionController.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\VersionController.cs",
+              "RelativeToolTip": "Controllers\\VersionController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:52:20.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MapProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "RelativeDocumentMoniker": "..\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "RelativeToolTip": "..\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T13:02:12.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\EmployeeService\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\..\\EmployeeService\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\EmployeeService\\EmployeeService.cs",
+              "RelativeToolTip": "..\\..\\EmployeeService\\EmployeeService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:13:37.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\AuthService\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\..\\AuthService\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\AuthService\\AuthService.cs",
+              "RelativeToolTip": "..\\..\\AuthService\\AuthService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:55:25.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:01:45.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAowJsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:21:21.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwC4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:57:01.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfigureSwaggerOptions.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\ConfigureSwaggerOptions.cs",
+              "RelativeDocumentMoniker": "ConfigureSwaggerOptions.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\ConfigureSwaggerOptions.cs",
+              "RelativeToolTip": "ConfigureSwaggerOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T12:09:49.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\AuthService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "..\\AuthService\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\AuthService\\IAuthService.cs",
+              "RelativeToolTip": "..\\AuthService\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:39:35.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\AuthService\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\AuthService\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\AuthService\\AuthService.cs",
+              "RelativeToolTip": "..\\AuthService\\AuthService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAIAwwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:39:41.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\EmployeeService\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\..\\EmployeeService\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\EmployeeService\\IEmployeeService.cs",
+              "RelativeToolTip": "..\\..\\EmployeeService\\IEmployeeService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:13:46.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PersonalLeaveDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.DataAccess\\PersonalLeaveDataAccess.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:00:06.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\PersonalLeave.Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeave.Models\\Employee.cs",
+              "RelativeToolTip": "..\\PersonalLeave.Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T12:58:08.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\EmployeeRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\EmployeeRequest.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\EmployeeRequest.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\EmployeeRequest.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:45:13.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPersonalLeaveDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.DataAccess\\IPersonalLeaveDataAccess.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:59:53.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\AuthService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "..\\..\\AuthService\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\AuthService\\IAuthService.cs",
+              "RelativeToolTip": "..\\..\\AuthService\\IAuthService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:55:23.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthService.csproj",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\AuthService\\AuthService.csproj",
+              "RelativeDocumentMoniker": "..\\..\\AuthService\\AuthService.csproj",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\AuthService\\AuthService.csproj",
+              "RelativeToolTip": "..\\..\\AuthService\\AuthService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T13:29:20.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PersonalLeaveApp.csproj",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\PersonalLeaveApp.csproj",
+              "RelativeDocumentMoniker": "PersonalLeaveApp.csproj",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\PersonalLeaveApp.csproj",
+              "RelativeToolTip": "PersonalLeaveApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T13:29:32.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MapProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\Map\\MapProfile.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T13:15:30.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\Models\\User.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.DataAccess\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\Models\\User.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.DataAccess\\Models\\User.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:19:17.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PersonalLeaveContext.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\Models\\PersonalLeaveContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.DataAccess\\Models\\PersonalLeaveContext.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\Models\\PersonalLeaveContext.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.DataAccess\\Models\\PersonalLeaveContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:59:25.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\LoginRequest.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\LoginRequest.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:31:15.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\Aestus\\PersonalLeaveApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T06:20:12.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\LoginResponse.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\LoginResponse.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:32:06.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\User.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\User.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\User.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\User.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:00:50.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PersonalLeave.DataAccess.csproj",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj",
+              "RelativeToolTip": "..\\..\\PersonalLeave.DataAccess\\PersonalLeave.DataAccess.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T11:57:40.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Employee.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\Employee.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:48:07.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Subject.cs",
+              "RelativeDocumentMoniker": "..\\..\\PersonalLeave.Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\ema19\\source\\repos\\PersonalLeave.Models\\Subject.cs",
+              "RelativeToolTip": "..\\..\\PersonalLeave.Models\\Subject.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:46:34.965Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

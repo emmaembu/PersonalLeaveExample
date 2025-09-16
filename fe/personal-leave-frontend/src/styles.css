@@ -1,0 +1,39 @@
+body {
+  display: flex;
+  justify-content: center; /* horizontalno-centro */
+  align-items: center;    /* vertikalno-centro */
+  min-height: 100vh;      /* visina viewport-a da bude cijela visina */
+  margin: 0;              /* ukloni default margine */
+  flex-direction: column; /* ako imate više sadržaja, da ne ide u redove */
+}
+
+/* Stil za tablice */
+table {
+  border-collapse: collapse; /* spojiti border-e */
+  width: 80%;                /* ili 100%, ili po želji */
+}
+
+table, th, td {
+  border: 1px solid black; /* crni border */
+}
+
+/* Uzglavlje tablice da bude boje, npr. plava */
+thead {
+  background-color: #4CAF50; /* zelena npr. */
+  color: white;              /* tekst u boji */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px; /* ili koliko želiš širinu */
+  margin: 0 auto; /* centriranje na stranici ako želiš */
+}
+
+form label, form input, form div {
+  margin-bottom: 10px; /* razmak između elemenata */
+}
+
+table th, table td {
+  width: 200px; /* ili koliko želiš, npr. 250px */
+}

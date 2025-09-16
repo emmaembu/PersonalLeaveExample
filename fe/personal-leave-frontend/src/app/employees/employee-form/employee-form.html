@@ -1,0 +1,37 @@
+<form [formGroup]="employeeForm" (ngSubmit)="onSubmit()">
+
+  <label>Ime</label>
+  <input formControlName="name" />
+  <div *ngIf="employeeForm.get('name')?.invalid && employeeForm.get('name')?.touched">
+    Name is required and must be at least 3 characters.
+  </div>
+
+    <label>Prezime</label>
+  <input formControlName="surname" />
+  <div *ngIf="employeeForm.get('surname')?.invalid && employeeForm.get('surname')?.touched">
+    Surname is required and must be at least 3 characters.
+  </div>
+
+    <label>Odjel</label>
+  <input formControlName="department" />
+  <div *ngIf="employeeForm.get('department')?.invalid && employeeForm.get('department')?.touched">
+    Department is required and must be at least 2 characters.
+  </div>
+  
+    <label>Radno mjesto</label>
+  <input formControlName="position" />
+  <div *ngIf="employeeForm.get('position')?.invalid && employeeForm.get('position')?.touched">
+    Position is required and must be at least 2 characters.
+  </div>
+
+  <label for="hireTime">Datum zapošljavanja</label>
+   <input formControlName="hireTime" type="datetime-local" />
+  <div *ngIf="employeeForm.get('hireTime')?.invalid && employeeForm.get('hireTime')?.touched">
+    HireTime is required and must be at least 2 characters.
+  </div>
+
+  <button type="submit" [disabled]="employeeForm.invalid || isAdmin">
+    {{ isEdit ? 'Update' : 'Create' }}
+  </button>
+
+</form>
